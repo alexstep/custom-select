@@ -62,6 +62,8 @@ jobs:
           NODE
 
       - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.4.5"
 
       - name: Install, test, and build
         run: |
